@@ -1,0 +1,12 @@
+ad : Zehra 
+soyad : Muradova 
+qrup : 5094 a2
+fakulte : informasiya ve komputer texnologiyalari
+seher: baki
+sevdiyim fenn: emeliyyat sistemi
+sevdiyim emeliyyat sistemi : Linux
+hobbi: piano calmag, resm cekmek, dil oyrenmek
+sevdiyim musiqi : winter on the weekend
+arzum: ozgur olmaq
+dil : azerbaycan , ingilis, ispan
+tarix : 09.12.2026

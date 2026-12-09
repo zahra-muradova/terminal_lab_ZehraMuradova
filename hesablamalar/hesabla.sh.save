@@ -1,0 +1,7 @@
+#!/bin/bash
+echo "=== Hesablamalar ==="
+echo "Toplama:" $(( 25 + 17 ))
+echo "Cixma:" $(( 25 - 17 ))
+echo "Vurma:" $(( 25 * 17 ))
+echo "Bolme:" $(( 25 / 4 ))
+echo "Qaliq:" $(( 25 

@@ -1,0 +1,3 @@
+bu laboratoriyada terminalda bir cox sey oyrendim bunlardan biri qovluq ve fayl yaratmaq.skript yazib chmod *x ile ise salmagi oyrenmek sonra ise cmp emri ile iki faylin ferqini tapdim
+.
+
