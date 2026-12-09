@@ -11,3 +11,4 @@ Muellif : Zehra Muradova , Qrup : 5094 a2
 ./metn/soz.sh
 
 tapsiriq tamamlandi.
+Son yoxlama edildi.
