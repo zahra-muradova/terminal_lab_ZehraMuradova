@@ -10,3 +10,4 @@ Muellif : Zehra Muradova , Qrup : 5094 a2
 ./hesablamalar/hesabla.sh
 ./metn/soz.sh
 
+tapsiriq tamamlandi.
